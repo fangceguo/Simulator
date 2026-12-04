@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-02 11:16:48 by Eclipse SUMO duarouter Version 1.13.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/duarouterConfiguration.xsd">
+
+    <input>
+        <net-file value="F:\TrafficSimulator\2024-10-29-12-22-29\osm.net.xml"/>
+        <route-files value="C:\Users\fg107\AppData\Local\Temp\tmp1v99nfpx\osm.truck.trips.xml"/>
+    </input>
+
+    <output>
+        <output-file value="C:\Users\fg107\AppData\Local\Temp\tmp1v99nfpx\osm.truck.trips.xml.tmp"/>
+        <write-trips value="true"/>
+    </output>
+
+    <time>
+        <begin value="0.0"/>
+        <end value="3600.0"/>
+    </time>
+
+    <report>
+        <no-warnings value="true"/>
+        <ignore-errors value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="truck_truck" vClass="truck"/>
+    <trip id="truck0" type="truck_truck" depart="0.00" departLane="best" from="-813381223#0" to="-27917641#1"/>
+    <trip id="truck1" type="truck_truck" depart="120.00" departLane="best" from="-3997781#3" to="2693172#2"/>
+    <trip id="truck2" type="truck_truck" depart="240.00" departLane="best" from="-198260628#5" to="-813024454#0"/>
+    <trip id="truck3" type="truck_truck" depart="360.00" departLane="best" from="-27917641#0" to="-8419272#1"/>
+    <trip id="truck4" type="truck_truck" depart="480.00" departLane="best" from="207825581#2" to="72880760"/>
+    <trip id="truck5" type="truck_truck" depart="600.00" departLane="best" departSpeed="max" from="72454096#0" to="-33854443#0"/>
+    <trip id="truck6" type="truck_truck" depart="720.00" departLane="best" from="-33859487" to="8419324#1"/>
+    <trip id="truck7" type="truck_truck" depart="840.00" departLane="best" from="-185493842#0" to="-15221063#1"/>
+    <trip id="truck9" type="truck_truck" depart="1080.00" departLane="best" from="33854365#1" to="-808508368#1"/>
+    <trip id="truck10" type="truck_truck" depart="1200.00" departLane="best" from="-813968007#2" to="-5038288#2"/>
+    <trip id="truck11" type="truck_truck" depart="1320.00" departLane="best" from="8497593#0" to="8419272#1"/>
+    <trip id="truck12" type="truck_truck" depart="1440.00" departLane="best" from="-8307589" to="-33859446#1"/>
+    <trip id="truck13" type="truck_truck" depart="1560.00" departLane="best" from="-8419324#1" to="220765538#0"/>
+    <trip id="truck14" type="truck_truck" depart="1680.00" departLane="best" from="-1070232809" to="8307591#2"/>
+    <trip id="truck15" type="truck_truck" depart="1800.00" departLane="best" from="8392329#1" to="33903645#0"/>
+    <trip id="truck16" type="truck_truck" depart="1920.00" departLane="best" from="808508374" to="-198260628#5"/>
+    <trip id="truck17" type="truck_truck" depart="2040.00" departLane="best" from="198261233#0" to="-263645801#0"/>
+    <trip id="truck18" type="truck_truck" depart="2160.00" departLane="best" from="24433777#0" to="901013596#2"/>
+    <trip id="truck19" type="truck_truck" depart="2280.00" departLane="best" from="943673804#1" to="625314981#1"/>
+    <trip id="truck20" type="truck_truck" depart="2400.00" departLane="best" departSpeed="max" from="72454096#0" to="-8419288"/>
+    <trip id="truck22" type="truck_truck" depart="2640.00" departLane="best" from="207824948#5" to="-5406386#2"/>
+    <trip id="truck24" type="truck_truck" depart="2880.00" departLane="best" from="-809392126#0" to="-8260470#2"/>
+    <trip id="truck25" type="truck_truck" depart="3000.00" departLane="best" from="-8307589" to="4422907#1"/>
+    <trip id="truck26" type="truck_truck" depart="3120.00" departLane="best" from="-1203819962" to="673383049#2"/>
+    <trip id="truck27" type="truck_truck" depart="3240.00" departLane="best" from="-72646639" to="140394196#1"/>
+    <trip id="truck28" type="truck_truck" depart="3360.00" departLane="best" from="9710590" to="-8260470#2"/>
+    <trip id="truck29" type="truck_truck" depart="3480.00" departLane="best" from="-9828178#0" to="2693172#7"/>
+</routes>

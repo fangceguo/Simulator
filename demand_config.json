@@ -1,0 +1,129 @@
+{
+  "_comment": "Configurable SUMO demand specification. Edit 'global' or 'vehicle_classes' and run generate_demand.bat (or: python generate_demand.py -c demand_config.json).",
+  "global": {
+    "net_file": "osm.net.xml",
+    "sumocfg_file": "osm.sumocfg",
+    "update_sumocfg": true,
+    "begin": 0,
+    "end": 3600,
+    "demand_scale": 0.3,
+    "seed": 42,
+    "random_depart": false,
+    "validate_trips": true,
+    "generate_routes": false
+  },
+  "vehicle_classes": [
+    {
+      "name": "passenger",
+      "enabled": true,
+      "vclass": "passenger",
+      "prefix": "veh",
+      "output_file": "osm.passenger.trips.xml",
+      "vehicles_per_hour": 8000,
+      "fringe_factor": 5.0,
+      "min_distance": 300,
+      "max_distance": null,
+      "lanes_weighted": true,
+      "length_weighted": false,
+      "allow_fringe_min_length": 1000,
+      "depart_lane": "best",
+      "depart_speed": null,
+      "fringe_depart_speed": "max",
+      "vtype_attributes": {
+        "carFollowModel": "Krauss",
+        "sigma": "0.5",
+        "tau": "1.0",
+        "color": "255,255,0"
+      }
+    },
+    {
+      "name": "truck",
+      "enabled": true,
+      "vclass": "truck",
+      "prefix": "truck",
+      "output_file": "osm.truck.trips.xml",
+      "vehicles_per_hour": 100,
+      "fringe_factor": 5.0,
+      "min_distance": 600,
+      "max_distance": null,
+      "lanes_weighted": false,
+      "length_weighted": false,
+      "allow_fringe_min_length": null,
+      "depart_lane": "best",
+      "depart_speed": null,
+      "fringe_depart_speed": "max",
+      "vtype_attributes": {}
+    },
+    {
+      "name": "pedestrian",
+      "enabled": true,
+      "vclass": "pedestrian",
+      "prefix": "ped",
+      "output_file": "osm.pedestrian.trips.xml",
+      "persons_per_hour": 5800,
+      "fringe_factor": 1.0,
+      "min_distance": 100,
+      "max_distance": 2000,
+      "walk_factor": 0.75,
+      "vtype_attributes": {
+        "color": "255,0,255"
+      }
+    },
+    {
+      "name": "bus",
+      "enabled": false,
+      "vclass": "bus",
+      "prefix": "bus",
+      "output_file": "osm.bus.trips.xml",
+      "vehicles_per_hour": 120,
+      "fringe_factor": 5.0,
+      "min_distance": 800,
+      "lanes_weighted": true,
+      "depart_lane": "best",
+      "fringe_depart_speed": "max",
+      "vtype_attributes": {
+        "color": "255,200,0"
+      }
+    },
+    {
+      "name": "delivery",
+      "enabled": false,
+      "vclass": "delivery",
+      "prefix": "van",
+      "output_file": "osm.delivery.trips.xml",
+      "vehicles_per_hour": 400,
+      "fringe_factor": 3.0,
+      "min_distance": 300,
+      "lanes_weighted": true,
+      "depart_lane": "best",
+      "vtype_attributes": {}
+    },
+    {
+      "name": "motorcycle",
+      "enabled": false,
+      "vclass": "motorcycle",
+      "prefix": "moto",
+      "output_file": "osm.motorcycle.trips.xml",
+      "vehicles_per_hour": 300,
+      "fringe_factor": 3.0,
+      "min_distance": 300,
+      "lanes_weighted": false,
+      "depart_lane": "best",
+      "vtype_attributes": {}
+    },
+    {
+      "name": "bicycle",
+      "enabled": false,
+      "vclass": "bicycle",
+      "prefix": "bike",
+      "output_file": "osm.bicycle.trips.xml",
+      "vehicles_per_hour": 250,
+      "fringe_factor": 1.0,
+      "min_distance": 200,
+      "max_distance": 3500,
+      "lanes_weighted": false,
+      "depart_lane": "best",
+      "vtype_attributes": {}
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<viewsettings>
+    <scheme name="real world (pedestrians visible)">
+        <opengl dither="0"/>
+        <background backgroundColor="51,128,51" showGrid="0" gridXSize="100.00" gridYSize="100.00"/>
+        <edges laneEdgeMode="0" scaleMode="0" laneShowBorders="1" showBikeMarkings="1" showLinkDecals="1" showLinkRules="1" showRails="1" hideConnectors="1" widthExaggeration="1.00" minSize="0.00" showDirection="0" showSublanes="1">
+            <colorScheme name="uniform">
+                <entry color="black" name="road"/>
+                <entry color="grey" name="sidewalk"/>
+                <entry color="192,66,44" name="bike lane"/>
+                <entry color="0,0,0,0" name="green verge"/>
+                <entry color="150,200,200" name="waterway"/>
+                <entry color="92,92,92" name="no passenger"/>
+                <entry color="red" name="closed"/>
+                <entry color="green" name="connector"/>
+            </colorScheme>
+        </edges>
+        <vehicles vehicleMode="0" vehicleQuality="2" vehicle_minSize="1.00" vehicle_exaggeration="1.00" vehicle_constantSize="0" showBlinker="1"/>
+        <persons personMode="0" personQuality="2" person_minSize="6.00" person_exaggeration="4.00" person_constantSize="0">
+            <colorScheme name="given person/type color">
+                <entry color="255,0,255"/>
+            </colorScheme>
+        </persons>
+        <junctions junctionMode="0" drawShape="1" drawCrossingsAndWalkingareas="1"/>
+    </scheme>
+    <delay value="20"/>
+</viewsettings>
