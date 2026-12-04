@@ -1,0 +1,17 @@
+taz_id,grid_row,grid_col,position,key_streets,car_edges,pedestrian_edges,total_edges
+TAZ_01_R1C1,1,1,R1C1 (North / West),Kensington Road; Victoria Road; Prince of Wales Terrace,44,50,50
+TAZ_02_R1C2,1,2,R1C2 (North / Mid-Col-2),Hyde Park Gate; Kensington Road; Kensington Gore,34,110,110
+TAZ_03_R1C3,1,3,R1C3 (North / Mid-Col-3),Kensington Gore; Kensington Road; Jay Mews,59,245,245
+TAZ_04_R1C4,1,4,R1C4 (North / East),Rutland Gate; Kensington Road; Portland Gate,44,60,60
+TAZ_05_R2C1,2,1,R2C1 (Mid-Row-2 / West),Victoria Road; Canning Place; St Alban&apos;s Grove,38,44,44
+TAZ_06_R2C2,2,2,R2C2 (Mid-Row-2 / Mid-Col-2),Hyde Park Gate; Queen&apos;s Gate Mews; Prince Consort Road,47,81,81
+TAZ_07_R2C3,2,3,R2C3 (Mid-Row-2 / Mid-Col-3),Exhibition Road; Prince&apos;s Gardens; Ennismore Gardens,48,112,112
+TAZ_08_R2C4,2,4,R2C4 (Mid-Row-2 / East),Rutland Gate; Ennismore Mews; Ennismore Gardens,48,61,61
+TAZ_09_R3C1,3,1,R3C1 (Mid-Row-3 / West),Launceston Place; Gloucester Road; Victoria Grove,47,56,56
+TAZ_10_R3C2,3,2,R3C2 (Mid-Row-3 / Mid-Col-2),Elvaston Place; Elvaston Mews; Queen&apos;s Gate Place,55,78,78
+TAZ_11_R3C3,3,3,R3C3 (Mid-Row-3 / Mid-Col-3),Dangoor Plaza; Exhibition Road; Imperial College Road,30,254,254
+TAZ_12_R3C4,3,4,R3C4 (Mid-Row-3 / East),Brompton Road; Cheval Place; Egerton Terrace,49,100,100
+TAZ_13_R4C1,4,1,R4C1 (South / West),Emperor&apos;s Gate; Cornwall Gardens; Grenville Place,51,67,67
+TAZ_14_R4C2,4,2,R4C2 (South / Mid-Col-2),Queen&apos;s Gate Gardens; Cromwell Road; Queen&apos;s Gate,45,62,63
+TAZ_15_R4C3,4,3,R4C3 (South / Mid-Col-3),Thurloe Place; Cromwell Road; Exhibition Road,44,114,130
+TAZ_16_R4C4,4,4,R4C4 (South / East),Egerton Gardens; Brompton Road; Egerton Terrace,40,47,47
