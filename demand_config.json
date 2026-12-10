@@ -9,7 +9,7 @@
     "od_units": "per_hour",
     "begin": 0,
     "end": 3600,
-    "demand_scale": 0.2,
+    "demand_scale": 0.3,
     "seed": 42,
     "random_depart": false,
     "validate_trips": true,

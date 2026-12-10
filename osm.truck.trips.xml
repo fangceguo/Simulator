@@ -1,22 +1,26 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
     <vType id="truck_truck" vClass="truck" />
-    <trip id="truck14" type="truck_truck" depart="432.18" departLane="best" departSpeed="max" fromTaz="TAZ_12_R3C4" toTaz="TAZ_13_R4C1" from="-8392321" to="9828385#1" />
-    <trip id="truck18" type="truck_truck" depart="535.89" departLane="best" departSpeed="max" fromTaz="TAZ_16_R4C4" toTaz="TAZ_14_R4C2" from="-4422938#2" to="4825919#0" />
-    <trip id="truck2" type="truck_truck" depart="635.80" departLane="best" departSpeed="max" fromTaz="TAZ_02_R1C2" toTaz="TAZ_16_R4C4" from="-33903645#0" to="8392329#1" />
-    <trip id="truck16" type="truck_truck" depart="758.09" departLane="best" departSpeed="max" fromTaz="TAZ_13_R4C1" toTaz="TAZ_12_R3C4" from="-819853630#0" to="156871427#0" />
-    <trip id="truck12" type="truck_truck" depart="987.89" departLane="best" departSpeed="max" fromTaz="TAZ_09_R3C1" toTaz="TAZ_12_R3C4" from="-813024454#0" to="-8392333" />
-    <trip id="truck15" type="truck_truck" depart="1101.92" departLane="best" departSpeed="max" fromTaz="TAZ_13_R4C1" toTaz="TAZ_02_R1C2" from="-819853630#1" to="220765534#0" />
-    <trip id="truck11" type="truck_truck" depart="1125.10" departLane="best" departSpeed="max" fromTaz="TAZ_09_R3C1" toTaz="TAZ_08_R2C4" from="-15221063#0" to="263645801#4" />
-    <trip id="truck6" type="truck_truck" depart="1332.58" departLane="best" departSpeed="max" fromTaz="TAZ_04_R1C4" toTaz="TAZ_09_R3C1" from="27917792" to="-819667168#1" />
-    <trip id="truck1" type="truck_truck" depart="1759.89" departLane="best" departSpeed="max" fromTaz="TAZ_01_R1C1" toTaz="TAZ_13_R4C1" from="-3997781#2" to="-9706217#0" />
-    <trip id="truck8" type="truck_truck" depart="2344.68" departLane="best" departSpeed="max" fromTaz="TAZ_05_R2C1" toTaz="TAZ_12_R3C4" from="9831054" to="670642942" />
-    <trip id="truck3" type="truck_truck" depart="2660.32" departLane="best" departSpeed="max" fromTaz="TAZ_03_R1C3" toTaz="TAZ_14_R4C2" from="33859446#1" to="207825589#2" />
-    <trip id="truck5" type="truck_truck" depart="2698.98" departLane="best" departSpeed="max" fromTaz="TAZ_04_R1C4" toTaz="TAZ_02_R1C2" from="263645801#2" to="-220765538#1" />
-    <trip id="truck9" type="truck_truck" depart="2720.28" departLane="best" departSpeed="max" fromTaz="TAZ_05_R2C1" toTaz="TAZ_16_R4C4" from="10399218#0" to="8392337#0" />
-    <trip id="truck13" type="truck_truck" depart="2836.95" departLane="best" departSpeed="max" fromTaz="TAZ_12_R3C4" toTaz="TAZ_09_R3C1" from="156871427#0" to="-939548789" />
+    <trip id="truck11" type="truck_truck" depart="200.09" departLane="best" departSpeed="max" fromTaz="TAZ_08_R2C4" toTaz="TAZ_01_R1C1" from="263645801#3" to="-8307591#0" />
+    <trip id="truck24" type="truck_truck" depart="389.09" departLane="best" departSpeed="max" fromTaz="TAZ_16_R4C4" toTaz="TAZ_03_R1C3" from="-4422837#0" to="4009025#1" />
+    <trip id="truck16" type="truck_truck" depart="432.18" departLane="best" departSpeed="max" fromTaz="TAZ_12_R3C4" toTaz="TAZ_02_R1C2" from="-8392321" to="841660799#2" />
+    <trip id="truck3" type="truck_truck" depart="635.80" departLane="best" departSpeed="max" fromTaz="TAZ_02_R1C2" toTaz="TAZ_13_R4C1" from="-33903645#0" to="9706217#0" />
+    <trip id="truck18" type="truck_truck" depart="758.09" departLane="best" departSpeed="max" fromTaz="TAZ_13_R4C1" toTaz="TAZ_02_R1C2" from="-819853630#0" to="198261233#0" />
+    <trip id="truck20" type="truck_truck" depart="953.72" departLane="best" departSpeed="max" fromTaz="TAZ_14_R4C2" toTaz="TAZ_01_R1C1" from="88443018#1" to="-5406386#2" />
+    <trip id="truck14" type="truck_truck" depart="987.89" departLane="best" departSpeed="max" fromTaz="TAZ_09_R3C1" toTaz="TAZ_01_R1C1" from="-813024454#0" to="-4825968" />
+    <trip id="truck17" type="truck_truck" depart="1101.92" departLane="best" departSpeed="max" fromTaz="TAZ_12_R3C4" toTaz="TAZ_05_R2C1" from="-8392337#0" to="10399218#1" />
+    <trip id="truck13" type="truck_truck" depart="1125.10" departLane="best" departSpeed="max" fromTaz="TAZ_08_R2C4" toTaz="TAZ_16_R4C4" from="-263645801#3" to="378425513" />
+    <trip id="truck7" type="truck_truck" depart="1332.58" departLane="best" departSpeed="max" fromTaz="TAZ_04_R1C4" toTaz="TAZ_01_R1C1" from="27917641#2" to="-4825968" />
+    <trip id="truck10" type="truck_truck" depart="1587.04" departLane="best" departSpeed="max" fromTaz="TAZ_05_R2C1" toTaz="TAZ_12_R3C4" from="-808508354#0" to="670642942" />
+    <trip id="truck1" type="truck_truck" depart="1759.89" departLane="best" departSpeed="max" fromTaz="TAZ_01_R1C1" toTaz="TAZ_13_R4C1" from="-3997781#2" to="-8419324#1" />
+    <trip id="truck9" type="truck_truck" depart="2344.68" departLane="best" departSpeed="max" fromTaz="TAZ_05_R2C1" toTaz="TAZ_03_R1C3" from="9831054" to="34401602#2" />
+    <trip id="truck25" type="truck_truck" depart="2612.45" departLane="best" departSpeed="max" fromTaz="TAZ_16_R4C4" toTaz="TAZ_13_R4C1" from="4422938#4" to="-9828385#1" />
+    <trip id="truck4" type="truck_truck" depart="2660.32" departLane="best" departSpeed="max" fromTaz="TAZ_03_R1C3" toTaz="TAZ_09_R3C1" from="33859446#1" to="-8419313" />
+    <trip id="truck6" type="truck_truck" depart="2698.98" departLane="best" departSpeed="max" fromTaz="TAZ_03_R1C3" toTaz="TAZ_15_R4C3" from="198261232#3" to="-313185430#0" />
+    <trip id="truck2" type="truck_truck" depart="2782.84" departLane="best" departSpeed="max" fromTaz="TAZ_01_R1C1" toTaz="TAZ_15_R4C3" from="-5406386#2" to="207824948#2" />
+    <trip id="truck21" type="truck_truck" depart="2914.05" departLane="best" departSpeed="max" fromTaz="TAZ_14_R4C2" toTaz="TAZ_12_R3C4" from="34886253#0" to="8392333" />
     <trip id="truck0" type="truck_truck" depart="3054.86" departLane="best" departSpeed="max" fromTaz="TAZ_01_R1C1" toTaz="TAZ_09_R3C1" from="4825968" to="8419307#1" />
-    <trip id="truck7" type="truck_truck" depart="3329.92" departLane="best" departSpeed="max" fromTaz="TAZ_04_R1C4" toTaz="TAZ_13_R4C1" from="-27917792" to="9828385#0" />
-    <trip id="truck4" type="truck_truck" depart="3500.50" departLane="best" departSpeed="max" fromTaz="TAZ_03_R1C3" toTaz="TAZ_15_R4C3" from="33859446#1" to="633929590#2" />
-    <trip id="truck17" type="truck_truck" depart="3588.64" departLane="best" departSpeed="max" fromTaz="TAZ_14_R4C2" toTaz="TAZ_01_R1C1" from="72454096#0" to="34147789" />
+    <trip id="truck8" type="truck_truck" depart="3329.92" departLane="best" departSpeed="max" fromTaz="TAZ_04_R1C4" toTaz="TAZ_05_R2C1" from="-27917792" to="8392376" />
+    <trip id="truck5" type="truck_truck" depart="3500.50" departLane="best" departSpeed="max" fromTaz="TAZ_03_R1C3" toTaz="TAZ_12_R3C4" from="33859446#1" to="8392324#2" />
+    <trip id="truck19" type="truck_truck" depart="3588.64" departLane="best" departSpeed="max" fromTaz="TAZ_13_R4C1" toTaz="TAZ_05_R2C1" from="8419319#3" to="-9831054" />
 </routes>

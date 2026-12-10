@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-10T13:37:12.849420+00:00 by Eclipse SUMO GUI 1.28.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="F:\TrafficSimulator\2024-10-29-12-22-29\osm.net.xml"/>
+        <route-files value="F:\TrafficSimulator\2024-10-29-12-22-29\osm.passenger.trips.xml,F:\TrafficSimulator\2024-10-29-12-22-29\osm.truck.trips.xml,F:\TrafficSimulator\2024-10-29-12-22-29\osm.pedestrian.trips.xml"/>
+        <additional-files value="F:\TrafficSimulator\2024-10-29-12-22-29\osm.poly.xml,F:\TrafficSimulator\2024-10-29-12-22-29\districts.taz.xml,F:\TrafficSimulator\2024-10-29-12-22-29\detectors.add.xml"/>
+    </input>
+
+    <processing>
+        <ignore-route-errors value="true"/>
+    </processing>
+
+    <routing>
+        <device.rerouting.adaptation-steps value="18"/>
+        <device.rerouting.adaptation-interval value="10"/>
+    </routing>
+
+    <report>
+        <verbose value="true"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <gui_only>
+        <gui-settings-file value="F:\TrafficSimulator\2024-10-29-12-22-29\osm.view.xml"/>
+    </gui_only>
+
+</sumoConfiguration>
+-->
+
+<detector xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/det_e1_file.xsd">
+    <interval begin="0.00" end="300.00" id="loop_-1070232809_0" nVehContrib="6" flow="72.00" occupancy="4.09" speed="5.75" harmonicMeanSpeed="2.45" length="5.00" nVehEntered="6"/>
+    <interval begin="0.00" end="300.00" id="loop_-1070232809_1" nVehContrib="0" flow="0.00" occupancy="0.00" speed="-1.00" harmonicMeanSpeed="-1.00" length="-1.00" nVehEntered="0"/>
+    <interval begin="300.00" end="600.00" id="loop_-1070232809_0" nVehContrib="12" flow="144.00" occupancy="6.17" speed="6.16" harmonicMeanSpeed="3.24" length="5.00" nVehEntered="12"/>
+    <interval begin="300.00" end="600.00" id="loop_-1070232809_1" nVehContrib="1" flow="12.00" occupancy="0.20" speed="8.50" harmonicMeanSpeed="8.50" length="5.00" nVehEntered="1"/>
+    <interval begin="600.00" end="900.00" id="loop_-1070232809_0" nVehContrib="10" flow="120.00" occupancy="3.25" speed="6.76" harmonicMeanSpeed="5.13" length="5.00" nVehEntered="10"/>
+    <interval begin="600.00" end="900.00" id="loop_-1070232809_1" nVehContrib="1" flow="12.00" occupancy="0.27" speed="6.16" harmonicMeanSpeed="6.16" length="5.00" nVehEntered="1"/>
+    <interval begin="900.00" end="1200.00" id="loop_-1070232809_0" nVehContrib="9" flow="108.00" occupancy="3.78" speed="5.84" harmonicMeanSpeed="3.97" length="5.00" nVehEntered="9"/>
+    <interval begin="900.00" end="1200.00" id="loop_-1070232809_1" nVehContrib="0" flow="0.00" occupancy="0.00" speed="-1.00" harmonicMeanSpeed="-1.00" length="-1.00" nVehEntered="0"/>
+</detector>

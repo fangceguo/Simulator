@@ -19,6 +19,8 @@ This folder contains an Eclipse SUMO simulation model of South Kensington / Knig
 | `signal_config.json` | **Editable signal control configuration** for all 12 traffic light controllers (`queue_adaptive`, `fixed_time`, `sumo_default`, or `custom`). |
 | `run_traci.bat` | **One-click TraCI launcher** that opens `sumo-gui` (or `--headless`) under live Python TraCI signal control and logs `signal_metrics.csv`. |
 | `traci_signal_control.py` | Python TraCI signal controller with real-time queue/pressure control, safe yellow/all-red intergreens, and a custom Python control hook. |
+| `detectors.add.xml` | **Inductive loop detectors (`<inductionLoop>` / E1)** monitoring motor-vehicle flow on Kensington Road link `-1070232809` (loaded via `osm.sumocfg`). |
+| `loop_output.xml` | Recorded `300` s (5-minute) vehicle counts, hourly flow rates, occupancy, and speed from `detectors.add.xml`. |
 | `osm.sumocfg` | Main SUMO simulation configuration file (double-click to open without TraCI, or run **`run_traci.bat`** to run with TraCI signal control). |
 | `osm.view.xml` | SUMO GUI display settings (`real world` styling with enlarged, high-contrast pedestrians). |
 | `osm.net.xml` | SUMO road/footpath network (1,579 normal edges, 1,135 junctions, 12 actuated traffic light controllers). |
@@ -175,3 +177,42 @@ At the end of every run (or when `sumo-gui` is closed), per-intersection phase s
   * `"sumo_default"`: Leaves that specific intersection under SUMO's built-in logic (useful when testing TraCI control on only 1 or 2 target intersections).
   * `"custom"`: Calls `custom_select_green_stage(...)` at the top of `traci_signal_control.py` so you can plug in custom RL, MPC, or CAV-priority algorithms in a few lines of Python.
 * `"enabled": false`: Equivalent to `"sumo_default"` (disables TraCI override on that signal).
+
+---
+
+## 8. Inductive Loop Detectors (Link Flow Monitoring)
+
+Inductive loop detectors (`<inductionLoop>`, E1) are defined in **`detectors.add.xml`** and loaded automatically via `<additional-files>` in `osm.sumocfg`.
+
+### A. Installed Detectors
+* **Monitored Link**: Kensington Road link `-1070232809` (approaching signal `12196781`), with one loop on each vehicle lane (`-1070232809_0` and `-1070232809_1`) placed `10` m upstream of the stop line (`pos="-10"`, `period="300"` s):
+  ```xml
+  <inductionLoop id="loop_-1070232809_0" name="Kensington Rd (-1070232809) Lane 0" lane="-1070232809_0" pos="-10" friendlyPos="true" period="300" file="loop_output.xml"/>
+  <inductionLoop id="loop_-1070232809_1" name="Kensington Rd (-1070232809) Lane 1" lane="-1070232809_1" pos="-10" friendlyPos="true" period="300" file="loop_output.xml"/>
+  ```
+* **Vehicles Only (Pedestrians Excluded)**: By default in SUMO, `<inductionLoop>` detects **vehicles only** and completely ignores `<person>` pedestrians. To restrict detection further to specific vehicle types (e.g., excluding bicycles), add `vTypes="veh_passenger truck_truck"`.
+
+### B. Adding Loops to Another Link
+1. In `sumo-gui`, right-click each vehicle lane of your target road link → **Copy name to clipboard** (e.g., `<edge_id>_0`, `<edge_id>_1`; skip grey pedestrian sidewalk lanes).
+2. Add one `<inductionLoop .../>` line per vehicle lane inside `detectors.add.xml`:
+   * `pos="-10"`: `10` m upstream from the downstream stop line (`pos="15"` measures `15` m from the upstream entry; `friendlyPos="true"` clamps safely on short lanes).
+   * `period="300"`: Aggregation interval in seconds (`"60"` = 1 min, `"300"` = 5 min, `"900"` = 15 min, `"3600"` = 1 hour).
+
+### C. Reading Flow Output & Live TraCI Values
+* **XML Output (`loop_output.xml`)**: Written automatically on every simulation run. Key attributes per `<interval>`:
+  * `nVehContrib` / `nVehEntered`: Vehicle count passing that lane during `[begin, end]`.
+  * `flow`: Equivalent hourly flow rate (**veh/h**) on that lane (**sum `flow` across all lanes of the link** for total link flow).
+  * `occupancy`: Percentage of time `[0–100%]` the loop was occupied.
+  * `speed` / `harmonicMeanSpeed`: Mean vehicle speed (`m/s`).
+* **Convert `loop_output.xml` to CSV**:
+  ```bat
+  F:\anaconda3\python.exe "C:\Program Files (x86)\SUMO\tools\xml\xml2csv.py" loop_output.xml
+  ```
+* **Read Live via TraCI** (inside `traci_signal_control.py`):
+  ```python
+  veh_this_step = traci.inductionloop.getLastStepVehicleNumber("loop_-1070232809_0")
+  occ_pct = traci.inductionloop.getLastStepOccupancy("loop_-1070232809_0")
+  ```
+* **GUI Visualization Tips**:
+  * Right-click any loop rectangle in `sumo-gui` → **Show Parameter** / **Open Tracker** to inspect live counts.
+  * SUMO hardcodes E1 `<inductionLoop>` wireframes in yellow; to display a different color, enable **Show additional name** under **`F9` → Additional**, overlay a colored `<poly fill="1" layer="10" .../>` in `detectors.add.xml`, or use a `2` m `<laneAreaDetector>` (E2, rendered in cyan).

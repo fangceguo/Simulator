@@ -254,6 +254,10 @@ def load_network_edge_metadata(net_file: Path) -> tuple[dict[str, dict[str, Any]
             outgoing_normal.add(f_id)
             incoming_normal.add(t_id)
 
+    for eid, meta in edges_meta.items():
+        meta["has_out"] = eid in outgoing_normal
+        meta["has_in"] = eid in incoming_normal
+
     # Entry fringe = has outgoing connections into network, no incoming normal edges
     entry_fringe = outgoing_normal - incoming_normal
     # Exit fringe = has incoming connections from network, no outgoing normal edges
@@ -295,21 +299,26 @@ def build_vclass_filtered_taz(
                 edge_ids.append(child.get("id", ""))
 
         taz_elem = ET.SubElement(dst_root, "taz", {"id": tid})
-        kept = 0
+        kept_src = 0
+        kept_snk = 0
+        is_ped = vclass == "pedestrian"
         for eid in edge_ids:
             meta = edges_meta.get(eid)
             if meta is None or not edge_allows_vclass(meta, vclass):
                 continue
             base_w = meta["length"] * (meta["num_lanes"] if lanes_weighted else 1.0)
-            src_w = base_w * (fringe_factor if eid in entry_fringe and fringe_factor > 0 else 1.0)
-            snk_w = base_w * (fringe_factor if eid in exit_fringe and fringe_factor > 0 else 1.0)
-            ET.SubElement(taz_elem, "tazSource", {"id": eid, "weight": f"{src_w:.2f}"})
-            ET.SubElement(taz_elem, "tazSink", {"id": eid, "weight": f"{snk_w:.2f}"})
-            kept += 1
+            if is_ped or meta.get("has_out", True):
+                src_w = base_w * (fringe_factor if eid in entry_fringe and fringe_factor > 0 else 1.0)
+                ET.SubElement(taz_elem, "tazSource", {"id": eid, "weight": f"{src_w:.2f}"})
+                kept_src += 1
+            if is_ped or meta.get("has_in", True):
+                snk_w = base_w * (fringe_factor if eid in exit_fringe and fringe_factor > 0 else 1.0)
+                ET.SubElement(taz_elem, "tazSink", {"id": eid, "weight": f"{snk_w:.2f}"})
+                kept_snk += 1
 
-        if kept == 0:
+        if kept_src == 0 or kept_snk == 0:
             raise ValueError(
-                f"TAZ '{tid}' in {base_taz_file.name} has 0 edges permitting vClass='{vclass}'."
+                f"TAZ '{tid}' in {base_taz_file.name} lacks connected source/sink edges for vClass='{vclass}'."
             )
 
     tree = ET.ElementTree(dst_root)

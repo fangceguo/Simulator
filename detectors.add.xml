@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <!-- Inductive loop detectors (E1) on Kensington Road link -1070232809 (52.69m, approaching junction 12196781) -->
+    <inductionLoop id="loop_-1070232809_0" name="Kensington Rd (-1070232809) Lane 0" lane="-1070232809_0" pos="-10" friendlyPos="true" period="300" file="loop_output.xml"/>
+    <inductionLoop id="loop_-1070232809_1" name="Kensington Rd (-1070232809) Lane 1" lane="-1070232809_1" pos="-10" friendlyPos="true" period="300" file="loop_output.xml"/>
+</additional>
