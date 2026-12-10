@@ -1,0 +1,545 @@
+{
+  "_comment": "TraCI traffic signal control configuration. Strategies: 'queue_adaptive' (real-time queue/pressure), 'fixed_time' (custom durations & offsets), 'sumo_default' (unmanaged), or 'custom' (Python hook in traci_signal_control.py).",
+  "global": {
+    "sumocfg_file": "osm.sumocfg",
+    "gui": true,
+    "auto_start": true,
+    "quit_on_end": false,
+    "end": 3600,
+    "decision_interval": 1,
+    "default_strategy": "queue_adaptive",
+    "min_green": 8,
+    "max_green": 50,
+    "yellow_duration": 3,
+    "all_red_duration": 0,
+    "queue_weight": 2.0,
+    "approaching_weight": 0.5,
+    "wait_age_weight": 0.15,
+    "switch_hysteresis": 1.5,
+    "metrics_output_csv": "signal_metrics.csv"
+  },
+  "controllers": [
+    {
+      "id": "12196781",
+      "alias": "kensington_ennismore",
+      "location": "Kensington Road / Ennismore Gardens / Prince of Wales Gate",
+      "enabled": true,
+      "strategy": "queue_adaptive",
+      "offset": 0,
+      "min_green": 8,
+      "max_green": 50,
+      "yellow_duration": 3,
+      "all_red_duration": 0,
+      "phases": [
+        {
+          "index": 0,
+          "duration": 42,
+          "state": "rrrrGGGggrrrrGGGgg",
+          "role": "green"
+        },
+        {
+          "index": 1,
+          "duration": 3,
+          "state": "rrrryyyyyrrrryyyyy",
+          "role": "yellow"
+        },
+        {
+          "index": 2,
+          "duration": 42,
+          "state": "GGggrrrrrGGggrrrrr",
+          "role": "green"
+        },
+        {
+          "index": 3,
+          "duration": 3,
+          "state": "yyyyrrrrryyyyrrrrr",
+          "role": "yellow"
+        }
+      ]
+    },
+    {
+      "id": "3818359148",
+      "alias": "brompton_crossing_1",
+      "location": "Brompton Road",
+      "enabled": true,
+      "strategy": "fixed_time",
+      "offset": 0,
+      "min_green": 8,
+      "max_green": 50,
+      "yellow_duration": 3,
+      "all_red_duration": 0,
+      "phases": [
+        {
+          "index": 0,
+          "duration": 82,
+          "state": "GGG",
+          "role": "green"
+        },
+        {
+          "index": 1,
+          "duration": 3,
+          "state": "yyy",
+          "role": "yellow"
+        },
+        {
+          "index": 2,
+          "duration": 5,
+          "state": "rrr",
+          "role": "all_red"
+        }
+      ]
+    },
+    {
+      "id": "3818359149",
+      "alias": "brompton_crossing_2",
+      "location": "Brompton Road",
+      "enabled": true,
+      "strategy": "fixed_time",
+      "offset": 0,
+      "min_green": 8,
+      "max_green": 50,
+      "yellow_duration": 3,
+      "all_red_duration": 0,
+      "phases": [
+        {
+          "index": 0,
+          "duration": 82,
+          "state": "GGG",
+          "role": "green"
+        },
+        {
+          "index": 1,
+          "duration": 3,
+          "state": "yyy",
+          "role": "yellow"
+        },
+        {
+          "index": 2,
+          "duration": 5,
+          "state": "rrr",
+          "role": "all_red"
+        }
+      ]
+    },
+    {
+      "id": "4897234609",
+      "alias": "brompton_crossing_3",
+      "location": "Brompton Road",
+      "enabled": true,
+      "strategy": "fixed_time",
+      "offset": 0,
+      "min_green": 8,
+      "max_green": 50,
+      "yellow_duration": 3,
+      "all_red_duration": 0,
+      "phases": [
+        {
+          "index": 0,
+          "duration": 82,
+          "state": "GG",
+          "role": "green"
+        },
+        {
+          "index": 1,
+          "duration": 3,
+          "state": "yy",
+          "role": "yellow"
+        },
+        {
+          "index": 2,
+          "duration": 5,
+          "state": "rr",
+          "role": "all_red"
+        }
+      ]
+    },
+    {
+      "id": "cluster_109670_1119490642_1119490643_306461357_3765209063_3765209066_3922716664_3922716665_3922716978",
+      "alias": "kensington_exhibition_princes",
+      "location": "Princes Gate / Kensington Road / Kensington Gore / Exhibition Road / West Carriage Drive",
+      "enabled": true,
+      "strategy": "queue_adaptive",
+      "offset": 0,
+      "min_green": 8,
+      "max_green": 50,
+      "yellow_duration": 3,
+      "all_red_duration": 0,
+      "phases": [
+        {
+          "index": 0,
+          "duration": 21,
+          "state": "ggGGggrrrrrGGgggrrrrrrrrrr",
+          "role": "green"
+        },
+        {
+          "index": 1,
+          "duration": 3,
+          "state": "ggyyggrrrrryygggrrrrrrrrrr",
+          "role": "yellow"
+        },
+        {
+          "index": 2,
+          "duration": 6,
+          "state": "ggrrGGrrrrrrrGgGrrrrrrrrrr",
+          "role": "green"
+        },
+        {
+          "index": 3,
+          "duration": 3,
+          "state": "yyrryyrrrrrrryyyrrrrrrrrrr",
+          "role": "yellow"
+        },
+        {
+          "index": 4,
+          "duration": 21,
+          "state": "rrrrrrGGGggrrrrrGGgggrrrrr",
+          "role": "green"
+        },
+        {
+          "index": 5,
+          "duration": 3,
+          "state": "rrrrrryyyggrrrrryygggrrrrr",
+          "role": "yellow"
+        },
+        {
+          "index": 6,
+          "duration": 6,
+          "state": "rrrrrrrrrGGrrrrrrrGGGrrrrr",
+          "role": "green"
+        },
+        {
+          "index": 7,
+          "duration": 3,
+          "state": "rrrrrrrrryyrrrrrrryyyrrrrr",
+          "role": "yellow"
+        },
+        {
+          "index": 8,
+          "duration": 21,
+          "state": "GrrrrrrrrrrrrrrrrrrrrGGGGg",
+          "role": "green"
+        },
+        {
+          "index": 9,
+          "duration": 3,
+          "state": "yrrrrrrrrrrrrrrrrrrrryyyyy",
+          "role": "yellow"
+        }
+      ]
+    },
+    {
+      "id": "cluster_1109765920_11120045780_1120466280_1120466283_12195919_2198682903_3765156896_5838630847_7369413096",
+      "alias": "kensington_queens_gate",
+      "location": "Queen&apos;s Gate / Kensington Gore / Kensington Road",
+      "enabled": true,
+      "strategy": "queue_adaptive",
+      "offset": 0,
+      "min_green": 8,
+      "max_green": 50,
+      "yellow_duration": 3,
+      "all_red_duration": 0,
+      "phases": [
+        {
+          "index": 0,
+          "duration": 18,
+          "state": "rrrrrrrGGGgggggrrrrrrrrrrrrrrrrrrrrrrrrrrrrGGGGGGgg",
+          "role": "green"
+        },
+        {
+          "index": 1,
+          "duration": 3,
+          "state": "rrrrrrryyyyyyyyrrrrrrrrrrrrrrrrrrrrrrrrrrrryyyyyyyy",
+          "role": "yellow"
+        },
+        {
+          "index": 2,
+          "duration": 20,
+          "state": "GGGGgggrrrrrrrrrrrrrrrrrrrrrrggGggggrrrrrrrrrrrrrrr",
+          "role": "green"
+        },
+        {
+          "index": 3,
+          "duration": 3,
+          "state": "yyyyyyyrrrrrrrrrrrrrrrrrrrrrryyyyyyyrrrrrrrrrrrrrrr",
+          "role": "yellow"
+        },
+        {
+          "index": 4,
+          "duration": 20,
+          "state": "rrrrrrrrrrrrrrrGGgggggrrrrrrrrrrrrrrGGGggggrrrrrrrr",
+          "role": "green"
+        },
+        {
+          "index": 5,
+          "duration": 3,
+          "state": "rrrrrrrrrrrrrrryyyyyyyrrrrrrrrrrrrrryyyyyyyrrrrrrrr",
+          "role": "yellow"
+        },
+        {
+          "index": 6,
+          "duration": 20,
+          "state": "rrrrrrrrrrrrrrrrrrrrrrGGGGGGgrrrrrGrrrrrrrrrrrrrrrr",
+          "role": "green"
+        },
+        {
+          "index": 7,
+          "duration": 3,
+          "state": "rrrrrrrrrrrrrrrrrrrrrryyyyyyyrrrrryrrrrrrrrrrrrrrrr",
+          "role": "yellow"
+        }
+      ]
+    },
+    {
+      "id": "cluster_1691189798_3764277439_3764277440_3765183178",
+      "alias": "kensington_gore_crossing",
+      "location": "Kensington Gore",
+      "enabled": true,
+      "strategy": "queue_adaptive",
+      "offset": 0,
+      "min_green": 8,
+      "max_green": 50,
+      "yellow_duration": 3,
+      "all_red_duration": 0,
+      "phases": [
+        {
+          "index": 0,
+          "duration": 42,
+          "state": "rrrrGgGgGGgg",
+          "role": "green"
+        },
+        {
+          "index": 1,
+          "duration": 3,
+          "state": "rrrryyyyyyyy",
+          "role": "yellow"
+        },
+        {
+          "index": 2,
+          "duration": 42,
+          "state": "GGGgrGrrrrrr",
+          "role": "green"
+        },
+        {
+          "index": 3,
+          "duration": 3,
+          "state": "yyyyryrrrrrr",
+          "role": "yellow"
+        }
+      ]
+    },
+    {
+      "id": "cluster_20963439_2290501003_3925964625_3925964636_6561682354",
+      "alias": "exhibition_thurloe",
+      "location": "Thurloe Place / Exhibition Road",
+      "enabled": true,
+      "strategy": "queue_adaptive",
+      "offset": 0,
+      "min_green": 8,
+      "max_green": 50,
+      "yellow_duration": 3,
+      "all_red_duration": 0,
+      "phases": [
+        {
+          "index": 0,
+          "duration": 42,
+          "state": "rrrrGGggGGgg",
+          "role": "green"
+        },
+        {
+          "index": 1,
+          "duration": 3,
+          "state": "rrrryyyyyyyy",
+          "role": "yellow"
+        },
+        {
+          "index": 2,
+          "duration": 42,
+          "state": "GGGgGrrrrrrr",
+          "role": "green"
+        },
+        {
+          "index": 3,
+          "duration": 3,
+          "state": "yyyyyrrrrrrr",
+          "role": "yellow"
+        }
+      ]
+    },
+    {
+      "id": "joinedS_0",
+      "alias": "cromwell_queens_gate",
+      "location": "Cromwell Road / Queen&apos;s Gate",
+      "enabled": true,
+      "strategy": "queue_adaptive",
+      "offset": 0,
+      "min_green": 8,
+      "max_green": 50,
+      "yellow_duration": 3,
+      "all_red_duration": 0,
+      "phases": [
+        {
+          "index": 0,
+          "duration": 18,
+          "state": "GGGGGGGGGGGrrrrrrrrrrrrrr",
+          "role": "green"
+        },
+        {
+          "index": 1,
+          "duration": 3,
+          "state": "yyyyyyyyyyyrrrrrrrrrrrrrr",
+          "role": "yellow"
+        },
+        {
+          "index": 2,
+          "duration": 20,
+          "state": "GGrGGGGrrrrGGGGGrrrrrrrrr",
+          "role": "green"
+        },
+        {
+          "index": 3,
+          "duration": 3,
+          "state": "yyryyyyrrrryyyyyrrrrrrrrr",
+          "role": "yellow"
+        },
+        {
+          "index": 4,
+          "duration": 20,
+          "state": "GGrGGGGrrrrrrrrrGGGGrrrrr",
+          "role": "green"
+        },
+        {
+          "index": 5,
+          "duration": 3,
+          "state": "yyryyyyrrrrrrrrryyyyrrrrr",
+          "role": "yellow"
+        },
+        {
+          "index": 6,
+          "duration": 20,
+          "state": "GGrGGGGrrrrrrrrrrrrrGGGGG",
+          "role": "green"
+        },
+        {
+          "index": 7,
+          "duration": 3,
+          "state": "yyryyyyrrrrrrrrrrrrryyyyy",
+          "role": "yellow"
+        }
+      ]
+    },
+    {
+      "id": "joinedS_1",
+      "alias": "brompton_thurloe",
+      "location": "Brompton Road / Thurloe Place",
+      "enabled": true,
+      "strategy": "queue_adaptive",
+      "offset": 0,
+      "min_green": 8,
+      "max_green": 50,
+      "yellow_duration": 3,
+      "all_red_duration": 0,
+      "phases": [
+        {
+          "index": 0,
+          "duration": 42,
+          "state": "GGGGGGrrGG",
+          "role": "green"
+        },
+        {
+          "index": 1,
+          "duration": 3,
+          "state": "yyyyyyrryy",
+          "role": "yellow"
+        },
+        {
+          "index": 2,
+          "duration": 42,
+          "state": "GGGrrGGGGr",
+          "role": "green"
+        },
+        {
+          "index": 3,
+          "duration": 3,
+          "state": "yyyrryyyyr",
+          "role": "yellow"
+        }
+      ]
+    },
+    {
+      "id": "joinedS_2",
+      "alias": "cromwell_place",
+      "location": "Cromwell Road / Cromwell Place",
+      "enabled": true,
+      "strategy": "queue_adaptive",
+      "offset": 0,
+      "min_green": 8,
+      "max_green": 50,
+      "yellow_duration": 3,
+      "all_red_duration": 0,
+      "phases": [
+        {
+          "index": 0,
+          "duration": 42,
+          "state": "GGGGrrrGGgGG",
+          "role": "green"
+        },
+        {
+          "index": 1,
+          "duration": 3,
+          "state": "yyyyrrryyyyy",
+          "role": "yellow"
+        },
+        {
+          "index": 2,
+          "duration": 42,
+          "state": "rrGGGGGrrrrr",
+          "role": "green"
+        },
+        {
+          "index": 3,
+          "duration": 3,
+          "state": "rryyyyyrrrrr",
+          "role": "yellow"
+        }
+      ]
+    },
+    {
+      "id": "joinedS_3",
+      "alias": "cromwell_exhibition",
+      "location": "Exhibition Road / Cromwell Road / Cromwell Gardens",
+      "enabled": true,
+      "strategy": "queue_adaptive",
+      "offset": 0,
+      "min_green": 8,
+      "max_green": 50,
+      "yellow_duration": 3,
+      "all_red_duration": 0,
+      "phases": [
+        {
+          "index": 0,
+          "duration": 42,
+          "state": "GGrrrGGGrrrGGG",
+          "role": "green"
+        },
+        {
+          "index": 1,
+          "duration": 3,
+          "state": "yyrrryyyrrryyy",
+          "role": "yellow"
+        },
+        {
+          "index": 2,
+          "duration": 42,
+          "state": "GGGGggrrGGggrr",
+          "role": "green"
+        },
+        {
+          "index": 3,
+          "duration": 3,
+          "state": "yyyyyyrryyyyrr",
+          "role": "yellow"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+controller_id,alias,location,strategy,green_stages,controlled_lanes,phase_switches,avg_halting_vehicles,max_halting_vehicles,avg_waiting_time_s
+12196781,kensington_ennismore,Kensington Road / Ennismore Gardens / Prince of Wales Gate,queue_adaptive,2,6,0,0.0,0,0.0
+3818359148,brompton_crossing_1,Brompton Road,fixed_time,1,3,4,0.027,2,0.063
+3818359149,brompton_crossing_2,Brompton Road,fixed_time,1,3,4,0.016,1,0.057
+4897234609,brompton_crossing_3,Brompton Road,fixed_time,1,2,4,0.0,0,0.0
+cluster_109670_1119490642_1119490643_306461357_3765209063_3765209066_3922716664_3922716665_3922716978,kensington_exhibition_princes,Princes Gate / Kensington Road / Kensington Gore / Exhibition Road / West Carriage Drive,queue_adaptive,5,8,16,0.178,2,0.956
+cluster_1109765920_11120045780_1120466280_1120466283_12195919_2198682903_3765156896_5838630847_7369413096,kensington_queens_gate,Queen&apos;s Gate / Kensington Gore / Kensington Road,queue_adaptive,4,10,10,0.082,1,0.352
+cluster_1691189798_3764277439_3764277440_3765183178,kensington_gore_crossing,Kensington Gore,queue_adaptive,2,5,4,0.0,0,0.0
+cluster_20963439_2290501003_3925964625_3925964636_6561682354,exhibition_thurloe,Thurloe Place / Exhibition Road,queue_adaptive,2,3,5,0.011,1,0.027
+joinedS_0,cromwell_queens_gate,Cromwell Road / Queen&apos;s Gate,queue_adaptive,4,14,21,0.566,4,5.32
+joinedS_1,brompton_thurloe,Brompton Road / Thurloe Place,queue_adaptive,2,7,14,0.183,3,1.014
+joinedS_2,cromwell_place,Cromwell Road / Cromwell Place,queue_adaptive,2,10,15,0.082,2,0.262
+joinedS_3,cromwell_exhibition,Exhibition Road / Cromwell Road / Cromwell Gardens,queue_adaptive,2,8,19,0.134,1,0.809

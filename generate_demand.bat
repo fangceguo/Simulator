@@ -5,7 +5,9 @@ pushd "%~dp0"
 
 REM Resolve SUMO_HOME if unset or missing tools\randomTrips.py
 if not exist "%SUMO_HOME%\tools\randomTrips.py" (
-    if exist "F:\Program Files (x86)\Eclipse\Sumo\tools\randomTrips.py" (
+    if exist "C:\Program Files (x86)\SUMO\tools\randomTrips.py" (
+        set "SUMO_HOME=C:\Program Files (x86)\SUMO"
+    ) else if exist "F:\Program Files (x86)\Eclipse\Sumo\tools\randomTrips.py" (
         set "SUMO_HOME=F:\Program Files (x86)\Eclipse\Sumo"
     )
 )
